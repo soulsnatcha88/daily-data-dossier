@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAWXBYTES | Daily Data Dossier</title>
+    <style>
+        :root {
+            --toxic-green: #00FF41;
+            --obsidian: #050505;
+            --dark-panel: #0a0a0a;
+            --border-dim: #222;
+        }
+        body { 
+            background-color: var(--obsidian); 
+            color: var(--toxic-green); 
+            font-family: 'Courier New', Courier, monospace; 
+            margin: 0; 
+            padding: 40px 20px; 
+            line-height: 1.6;
+            background-image: linear-gradient(rgba(0, 255, 65, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 255, 65, 0.03) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+        .container { 
+            max-width: 1000px; 
+            margin: 0 auto; 
+        }
+        .header-sys {
+            font-size: 0.9rem;
+            color: #555;
+            border-bottom: 1px solid var(--border-dim);
+            padding-bottom: 10px;
+            margin-bottom: 40px;
+            letter-spacing: 1px;
+        }
+        h1 { 
+            font-size: 3rem; 
+            text-transform: uppercase; 
+            letter-spacing: 2px; 
+            margin-bottom: 5px; 
+            color: #fff; 
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+        }
+        .tagline { 
+            color: var(--toxic-green); 
+            font-size: 1.2rem; 
+            font-weight: bold;
+            margin-bottom: 40px; 
+        }
+        .intel-block {
+            background: var(--dark-panel);
+            border-left: 4px solid var(--toxic-green);
+            padding: 20px 30px;
+            margin-bottom: 50px;
+            color: #ccc;
+            font-size: 1.1rem;
+        }
+        .intel-block strong { color: #fff; }
+        .grid { 
+            display: flex; 
+            gap: 30px; 
+        }
+        @media (max-width: 768px) { .grid { flex-direction: column; } }
+        .card { 
+            flex: 1; 
+            border: 1px solid var(--border-dim); 
+            padding: 40px; 
+            background: var(--dark-panel); 
+            transition: all 0.3s ease;
+            position: relative;
+        }
+        .card:hover {
+            border-color: var(--toxic-green);
+            box-shadow: 0 0 20px rgba(0, 255, 65, 0.1);
+        }
+        .card.elite { 
+            border-color: #444; 
+            background: #080808; 
+        }
+        .card.elite:hover {
+            border-color: #fff;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+        }
+        .card h2 { 
+            margin-top: 0; 
+            color: #fff; 
+            font-size: 1.8rem;
+            border-bottom: 1px solid var(--border-dim); 
+            padding-bottom: 15px; 
+        }
+        .price { 
+            font-size: 2.5rem; 
+            font-weight: bold; 
+            margin: 25px 0; 
+            color: var(--toxic-green);
+        }
+        .card.elite .price { color: #fff; font-size: 2rem;}
+        ul { 
+            padding-left: 20px; 
+            color: #aaa; 
+            margin-bottom: 40px;
+        }
+        li { margin-bottom: 15px; }
+        .btn { 
+            display: block; 
+            padding: 18px 20px; 
+            background-color: var(--toxic-green); 
+            color: #000; 
+            text-decoration: none; 
+            font-weight: bold; 
+            text-transform: uppercase; 
+            text-align: center; 
+            transition: 0.3s; 
+            border: none; 
+            cursor: pointer;
+            letter-spacing: 1px;
+        }
+        .btn:hover { 
+            background-color: #fff; 
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+        }
+        .btn-elite { 
+            background-color: transparent; 
+            color: #fff; 
+            border: 1px solid #fff; 
+        }
+        .btn-elite:hover { 
+            background-color: #fff; 
+            color: #000; 
+        }
+        .footer { 
+            margin-top: 60px; 
+            text-align: center; 
+            font-size: 0.85rem; 
+            color: #444; 
+            border-top: 1px solid var(--border-dim);
+            padding-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header-sys">/// FAWXBYTES SYNDICATE | SECURE CONNECTION ESTABLISHED</div>
+        
+        <h1>[OMEGA] Daily Data Dossier</h1>
+        <div class="tagline">MA GATEWAY | 10% APEX INTELLIGENCE</div>
+        
+        <div class="intel-block">
+            <strong>THE EDGE:</strong> Standard B2B lead agencies charge $5,000+ a month for recycled lists. We bypass the agencies. While your competition waits for public databases to update, you receive the raw filing data on every new LLC and Corporation in Massachusetts at <strong>07:00 AM EST</strong> every morning. You are the first to strike.
+            <br><br>
+            <strong>THE ARK:</strong> To preserve the extreme conversion rates of this intelligence, FawxBytes strictly limits access to <strong>5 active licenses per state.</strong> Once all 5 seats are filled, the gateway is locked. 
+        </div>
+        
+        <div class="grid">
+            <div class="card">
+                <h2>Syndicate Seat</h2>
+                <div class="price">$2,497 <span style="font-size: 1rem; color: #666;">/ MONTH</span></div>
+                <ul>
+                    <li>1 of 5 exclusive MA state licenses.</li>
+                    <li>Daily 07:00 AM raw data transmission.</li>
+                    <li>Sanitized CSV/JSON format.</li>
+                    <li>Instant Terminal Access.</li>
+                </ul>
+                <a href="https://fawxbytes.gumroad.com/l/ttfprl" class="btn">Secure Terminal Access</a>
+            </div>
+            
+            <div class="card elite">
+                <h2>Sovereign Monopoly</h2>
+                <div class="price">Price Upon Request</div>
+                <ul>
+                    <li>Total state-wide exclusivity.</li>
+                    <li>All other MA Syndicate Seats terminated.</li>
+                    <li>100% information monopoly lock-in.</li>
+                    <li>Direct wire / invoiced execution.</li>
+                </ul>
+                <a href="mailto:royaleblack88@gmail.com?subject=Execution:%20Sovereign%20Monopoly%20Buyout%20(MA)" class="btn btn-elite">Initiate Buyout Protocol</a>
+            </div>
+        </div>
+        
+        <div class="footer">
+            [CLASSIFICATION: INSTITUTIONAL DATA FEED] <br>
+            Raw data infrastructure. Zero technical support provided. All sales final.<br>
+            FawxBytes Syndicate &copy; 2026
+        </div>
+    </div>
+</body>
+</html>
